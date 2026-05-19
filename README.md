@@ -1,0 +1,4 @@
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=EriK013_uj-ebiznes-zadanie7-server&metric=bugs)](https://sonarcloud.io/summary/new_code?id=EriK013_uj-ebiznes-zadanie7-server)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=EriK013_uj-ebiznes-zadanie7-server&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=EriK013_uj-ebiznes-zadanie7-server)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=EriK013_uj-ebiznes-zadanie7-server&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=EriK013_uj-ebiznes-zadanie7-server)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=EriK013_uj-ebiznes-zadanie7-server&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=EriK013_uj-ebiznes-zadanie7-server)
