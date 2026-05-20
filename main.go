@@ -46,7 +46,7 @@ func handlePayment(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	fmt.Println("Otrzymano płatność:", data)
+	fmt.Println("Otrzymano płatność")
 
 	w.WriteHeader(http.StatusOK)
 	if _, err := w.Write([]byte(`{"status": "ok"}`)); err != nil {
